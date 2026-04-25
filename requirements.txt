@@ -1,0 +1,15 @@
+# Core
+flet>=0.21.0
+python-socketio[asyncio_client]>=5.10.0
+websockets>=12.0
+httpx>=0.27.0
+
+# Security
+keyring>=25.0.0
+
+# MetaTrader5 (Windows only — auto-skipped on Mac/Linux)
+MetaTrader5; sys_platform == "win32"
+
+# Utilities
+python-dotenv>=1.0.0
+loguru>=0.7.0
